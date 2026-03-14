@@ -1,0 +1,32 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Introduction" />
+
+# Shared Design System
+
+Cross-platform design system with shared tokens, React (web) and React Native components.
+
+## Architecture
+
+```
+tokens (W3C DTCG) → primitives (TS) → components (web + native)
+```
+
+- **Tokens** define raw values in W3C DTCG format
+- **Primitives** export tokens as typed TypeScript constants
+- **Components** consume primitives — never raw values
+
+## Platforms
+
+- **PDX/\*** — React web components
+- **PDX Native/\*** — React Native components
+
+Both platforms share the same tokens and primitives, ensuring visual consistency.
+
+## PDX Integration
+
+This design system is managed by the PDX Design Framework:
+- **Relay** generates component specs → stories are auto-created here
+- **Kai** checks this library before designing new components
+- **Sage** verifies implementations against specs
+- **Lux** reviews visual polish against token values

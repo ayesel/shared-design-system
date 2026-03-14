@@ -1,0 +1,35 @@
+{
+  "color": {
+    "background": {
+      "primary":   { "$value": "{color.primitive.white}", "$type": "color", "$description": "Main background" },
+      "secondary": { "$value": "{color.primitive.gray.50}", "$type": "color", "$description": "Subtle background" },
+      "tertiary":  { "$value": "{color.primitive.gray.100}", "$type": "color", "$description": "Muted background" }
+    },
+    "text": {
+      "primary":   { "$value": "{color.primitive.gray.900}", "$type": "color", "$description": "Primary text" },
+      "secondary": { "$value": "{color.primitive.gray.500}", "$type": "color", "$description": "Secondary/muted text" },
+      "tertiary":  { "$value": "{color.primitive.gray.400}", "$type": "color", "$description": "Hint text" },
+      "inverse":   { "$value": "{color.primitive.white}", "$type": "color", "$description": "Text on dark backgrounds" }
+    },
+    "border": {
+      "default": { "$value": "{color.primitive.gray.200}", "$type": "color" },
+      "strong":  { "$value": "{color.primitive.gray.300}", "$type": "color" }
+    },
+    "feedback": {
+      "error":   { "$value": "{color.primitive.red.500}", "$type": "color", "$description": "Error states" },
+      "warning": { "$value": "{color.primitive.amber.500}", "$type": "color", "$description": "Warning states" },
+      "success": { "$value": "{color.primitive.green.500}", "$type": "color", "$description": "Success states" },
+      "info":    { "$value": "{color.primitive.teal.500}", "$type": "color", "$description": "Informational" }
+    },
+    "interactive": {
+      "primary":       { "$value": "{color.primitive.teal.600}", "$type": "color", "$description": "Primary actions" },
+      "primaryHover":  { "$value": "{color.primitive.teal.700}", "$type": "color", "$description": "Primary hover" },
+      "primaryActive": { "$value": "{color.primitive.teal.800}", "$type": "color", "$description": "Primary active/pressed" }
+    },
+    "priority": {
+      "essential":   { "$value": "{color.primitive.red.500}", "$type": "color", "$description": "Must-have items" },
+      "recommended": { "$value": "{color.primitive.amber.500}", "$type": "color", "$description": "Should-have items" },
+      "niceToHave":  { "$value": "{color.primitive.green.500}", "$type": "color", "$description": "Optional items" }
+    }
+  }
+}

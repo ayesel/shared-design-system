@@ -1,0 +1,30 @@
+{
+  "component": {
+    "button": {
+      "borderRadius": { "$value": "{borderRadius.md}", "$type": "dimension" },
+      "fontWeight": { "$value": "{typography.fontWeight.medium}", "$type": "fontWeight" },
+      "sm": {
+        "paddingX": { "$value": "{spacing.sm}", "$type": "dimension" },
+        "paddingY": { "$value": "{spacing.xs}", "$type": "dimension" },
+        "fontSize": { "$value": "{typography.fontSize.sm}", "$type": "dimension" }
+      },
+      "md": {
+        "paddingX": { "$value": "{spacing.md}", "$type": "dimension" },
+        "paddingY": { "$value": "{spacing.sm}", "$type": "dimension" },
+        "fontSize": { "$value": "{typography.fontSize.base}", "$type": "dimension" }
+      },
+      "lg": {
+        "paddingX": { "$value": "{spacing.lg}", "$type": "dimension" },
+        "paddingY": { "$value": "{spacing.md}", "$type": "dimension" },
+        "fontSize": { "$value": "{typography.fontSize.base}", "$type": "dimension" }
+      }
+    },
+    "badge": {
+      "borderRadius": { "$value": "{borderRadius.full}", "$type": "dimension" },
+      "fontWeight": { "$value": "{typography.fontWeight.medium}", "$type": "fontWeight" },
+      "fontSize": { "$value": "{typography.fontSize.xs}", "$type": "dimension" },
+      "paddingX": { "$value": "{spacing.xs}", "$type": "dimension" },
+      "paddingY": { "$value": "{spacing.xxs}", "$type": "dimension" }
+    }
+  }
+}
